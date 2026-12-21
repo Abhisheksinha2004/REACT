@@ -4,3 +4,7 @@ ex---
 CodingSchool.com=/ -> for main page
 CodingSchool.com/courses=/courses
 CodingSchool.com/about=/about
+
+MemoryRouter is a declarative router that stores all entries in the memory
+
+Nextjs uses StaticRouter
